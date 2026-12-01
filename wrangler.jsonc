@@ -1,7 +1,23 @@
 {
   "name": "biru-security-compro",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist" },
-  "d1_databases": [{ "binding": "DB", "database_name": "biru-security-compro-db", "database_id": "4cae7a29-7c90-4f0c-9618-097722256173" }],
-  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "biru-security-compro-media" }]
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "biru-security-compro-db",
+      "database_id": "4cae7a29-7c90-4f0c-9618-097722256173"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "biru-security-compro-media"
+    }
+  ],
+  "main": "worker.js"
 }
