@@ -13,7 +13,7 @@ const { title, lang = 'id' } = Astro.props;
 <html lang={lang} class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="description" content="BIRU Security Services - Solusi Layanan Pengamanan dan Manajemen Fasilitas Terpadu" />
+    <meta name="description" content={lang === 'id' ? 'Jasa pengamanan dan tenaga pendukung dari BIRU Security Services.' : 'Security services and support staff from BIRU Security Services.'} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
