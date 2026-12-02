@@ -7,7 +7,7 @@ const isId = lang === 'id';
 const waLink = "https://api.whatsapp.com/send/?phone=6281230743984&text&type=phone_number&app_absent=0";
 
 const content = {
-  h1: isId ? 'Layanan Pengamanan untuk Bisnis dan Aset Anda' : 'Security Services for Your Business and Assets',
+  h1: isId ? 'Jasa pengamanan dan perlindungan aset' : 'Security services and asset protection',
   desc: isId 
     ? 'BIRU Security Services, di bawah PT Bangun Insan Reksa Utama, menyediakan jasa pengamanan fisik dan pemantauan berbasis teknologi untuk bisnis Anda.'
     : 'BIRU Security Services, part of PT Bangun Insan Reksa Utama, provides on-site security and technology-based monitoring for businesses.',
@@ -31,15 +31,7 @@ const content = {
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 w-full">
     <div class="max-w-3xl">
       <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-        {isId ? (
-          <>
-            Solusi Layanan <span class="text-accent">Pengamanan</span> dan Proteksi Aset Terpercaya
-          </>
-        ) : (
-          <>
-            EMPOWERING <span class="text-accent">SECURITY</span> TRANSFORMATION
-          </>
-        )}
+        {content.h1}
       </h1>
       
       <p class="text-lg md:text-xl text-gray-200 mb-10 leading-relaxed">

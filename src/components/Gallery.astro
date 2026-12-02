@@ -36,7 +36,7 @@ const content = {
 
     <div class="relative px-4 sm:px-8">
       {/* Carousel Container */}
-      <div id="gallery-carousel" class="flex overflow-x-auto scrollbar-none snap-x snap-mandatory gap-6 pb-4 scroll-smooth">
+      <div id="gallery-carousel" tabindex="0" role="region" aria-label={isId ? 'Galeri kegiatan' : 'Activity gallery'} class="flex overflow-x-auto scrollbar-none snap-x snap-mandatory gap-6 pb-4 scroll-smooth focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
         {content.images.map((img) => (
           <div class="snap-start shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(25%-18px)] aspect-[4/3] relative overflow-hidden rounded-xl bg-gray-100 shadow-sm group">
             <img 

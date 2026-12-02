@@ -103,13 +103,13 @@ const content = {
 
     {/* Clients Carousel */}
     <div class="pt-12 border-t border-gray-200">
-      <p class="text-center text-sm font-bold text-gray-500 uppercase tracking-widest mb-8">
+      <p class="text-center text-sm font-bold text-gray-600 uppercase tracking-widest mb-8">
         {content.partnersTitle}
       </p>
       
       <div class="relative px-4 sm:px-8">
         {/* Carousel Viewport */}
-        <div id="clients-carousel" class="flex overflow-x-auto scrollbar-none snap-x snap-mandatory gap-6 pb-4 scroll-smooth items-center">
+        <div id="clients-carousel" tabindex="0" role="region" aria-label={isId ? 'Daftar klien' : 'Client list'} class="flex overflow-x-auto scrollbar-none snap-x snap-mandatory gap-6 pb-4 scroll-smooth items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
           {content.partners.map((partner) => (
             <div class="snap-start shrink-0 w-[calc(50%-12px)] sm:w-[calc(33.333%-16px)] md:w-[calc(25%-18px)] lg:w-[calc(16.666%-20px)] h-20 flex items-center justify-center p-2">
               <img 
